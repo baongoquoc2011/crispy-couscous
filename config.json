@@ -5,17 +5,17 @@
     "MAINTENANCE_MODE": false,
     "iconUnsend": {
         "status": true,
-        "icon": "❤"
+        "icon": "⭐"
     },
-    "notiGroup": false,
+    "notiGroup": true,
     "NOTIFICATION": true,
-    "allowInbox": false,
+    "allowInbox": true,
     "commandDisabled": [],
     "eventDisabled": [],
     "autoClean": true,
     "ACCESSTOKEN": "/",
-    "BOTNAME": "Lương Trường Khôi",
-    "AMDIN_NAME": "Có lỗi báo mình fix qua link bên dưới:",
+    "BOTNAME": "⭐ Premium Bot 5⭐ | Multi-Platform",
+    "AMDIN_NAME": "Bot Premium 5⭐ - Hỗ trợ đa nền tảng:",
     "FACEBOOK_ADMIN": "https://www.facebook.com/100018277053087",
     "PREFIX": "/",
     "ADMINBOT": [
@@ -24,6 +24,13 @@
     "NDH": [
         "61566675178081"
     ],
+    "PREMIUM_FEATURES": {
+        "multiPlatform": true,
+        "advancedAI": true,
+        "customCommands": true,
+        "analytics": true,
+        "autoModeration": true
+    },
     "DATABASE": {
         "sqlite": {
             "storage": "antists.sqlite"

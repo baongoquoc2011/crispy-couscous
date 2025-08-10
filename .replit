@@ -5,8 +5,24 @@ run = "npm run start"
 channel = "stable-25_05"
 
 [deployment]
-run = ["sh", "-c", "npm run start"]
+run = ["sh", "-c", "node index.js"]
 
 [[ports]]
 localPort = 2025
 externalPort = 80
+
+[workflows]
+runButton = "Premium Bot 5⭐"
+
+[[workflows.workflow]]
+name = "Premium Bot 5⭐"
+author = 46215277
+mode = "sequential"
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "npm install"
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "node index.js"
